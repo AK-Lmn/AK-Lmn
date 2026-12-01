@@ -2,11 +2,19 @@
 
 External open-source contributions — 157 merged PRs documented here, across the Flisk, XERJ, Quay, DevBoard and other ecosystems.
 
-Total merged PRs across all repositories (including my own projects like LibriQ): **256** as of 23 Nov 2026, per GitHub.
+Total merged PRs across all repositories (including my own projects like LibriQ): **416+** as of 01 Dec 2026, per GitHub.
 
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintainer / reviewer.
 
 ---
+#### `flisk-sh` Ecosystem (Recent PRs: 27 Nov – 01 Dec 2026)
+`›` `[FIX]` &nbsp;·&nbsp; [fix(help): list maintainers command in Utilities group (#88)](https://github.com/flisk-sh/flisk-cli/pull/135)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Slack plugin command parser (#498)](https://github.com/flisk-sh/chat/pull/565)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Notion plugin command parser (#499)](https://github.com/flisk-sh/chat/pull/566)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(approvals): add webhook verification and single-use signed approvals](https://github.com/flisk-sh/bot/pull/28)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(queue): add private founder cycle queue with leases and dead-letter](https://github.com/flisk-sh/jobs/pull/50)<br/>
+`›` `[FIX]` &nbsp;·&nbsp; [fix(auth): trust explicit origin allowlist instead of *.flisk.si wildcard](https://github.com/flisk-sh/login/pull/25)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; 49 ecosystem `SECURITY.md` / `LICENSE` / `CI` / `test/smoke.test.js` PRs across `flisk-sh/*`<br/>
 #### [`flisk-sh/flisk`](https://github.com/flisk-sh/flisk) (88 Merged in Core)
 `›` `[FEAT]` &nbsp;·&nbsp; [feat(json): report specific error codes for named FliskError types (#3849)](https://github.com/flisk-sh/flisk/pull/4909)<br/>
 `›` `[FIX]` &nbsp;·&nbsp; [fix(config): suggest closest matching key on unknown service.json field (#5144)](https://github.com/flisk-sh/flisk/pull/5164)<br/>

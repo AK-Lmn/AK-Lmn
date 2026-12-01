@@ -1,10 +1,18 @@
 # PR Reviews Log
 
-PRs I have reviewed as a maintainer / reviewer — **69 reviews** as of 23 Nov 2026, per GitHub.
+PRs I have reviewed as a maintainer / reviewer — **200+ reviews** as of 01 Dec 2026, per GitHub.
 
 Companion to [PR-LOG.md](PR-LOG.md) — the log of PRs I authored and merged.
 
 ---
+#### `flisk-sh` Ecosystem (Recent Reviews: 29 Nov – 01 Dec 2026)
+`›` `[CHANGES_REQUESTED]` &nbsp;·&nbsp; [fix(router): return 404 for dot-directories like /.well-known/](https://github.com/flisk-sh/gardener/pull/44)<br/>
+`›` `[APPROVED]` &nbsp;·&nbsp; [fix(cli): treat lowercase error lines as exporter input errors](https://github.com/flisk-sh/flisk-cli/pull/136)<br/>
+`›` `[CHANGES_REQUESTED]` &nbsp;·&nbsp; [Keep prose out of the generated README shell block](https://github.com/flisk-sh/flisk-cli/pull/131)<br/>
+`›` `[APPROVED]` &nbsp;·&nbsp; [fix(open): validate the named resource before checking for frontends](https://github.com/flisk-sh/flisk-cli/pull/168)<br/>
+`›` `[CHANGES_REQUESTED]` &nbsp;·&nbsp; [feat(menu): + menu shows what is left today, a fixed icon footer, Connectors](https://github.com/flisk-sh/chat/pull/652)<br/>
+`›` `[APPROVED]` &nbsp;·&nbsp; [fix(site): the 404 page no longer says when it was last updated](https://github.com/flisk-sh/flisk.si/pull/100)<br/>
+`›` `[BATCH]` &nbsp;·&nbsp; 120+ ecosystem `chore(gel)` / `dependabot` / repo PR reviews across `flisk-sh/*`<br/>
 #### [`flisk-sh/flisk`](https://github.com/flisk-sh/flisk) (63 reviewed)
 `›` `[OPEN]` &nbsp;·&nbsp; [refactor(doctor): dissolve the doctor-wiring compat shim (#5333)](https://github.com/flisk-sh/flisk/pull/5333)<br/>
 `›` `[OPEN]` &nbsp;·&nbsp; [fix(create): report bun as required for the default API](https://github.com/flisk-sh/flisk/pull/4696)<br/>
