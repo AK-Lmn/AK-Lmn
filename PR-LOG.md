@@ -2,7 +2,7 @@
 
 External open-source contributions — 157 merged PRs documented here, across the Flisk, XERJ, Quay, DevBoard and other ecosystems.
 
-Total merged PRs across all repositories (including my own projects like LibriQ): **416+** as of 01 Dec 2026, per GitHub.
+Total merged PRs across all repositories (including my own projects like LibriQ): **297** merged (**429** total authored) as of 01 Dec 2026, per GitHub.
 
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintainer / reviewer.
 
