@@ -7,14 +7,241 @@ Total merged PRs across all repositories (including my own projects like LibriQ)
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) â€” PRs I have reviewed as a maintainer / reviewer.
 
 ---
-#### `flisk-sh` Ecosystem (Recent PRs: 27 Nov â€“ 01 Dec 2026)
-`â€º` `[FIX]` &nbsp;Â·&nbsp; [fix(help): list maintainers command in Utilities group (#88)](https://github.com/flisk-sh/flisk-cli/pull/135)<br/>
-`â€º` `[FEAT]` &nbsp;Â·&nbsp; [feat(plugins): implement Slack plugin command parser (#498)](https://github.com/flisk-sh/chat/pull/565)<br/>
-`â€º` `[FEAT]` &nbsp;Â·&nbsp; [feat(plugins): implement Notion plugin command parser (#499)](https://github.com/flisk-sh/chat/pull/566)<br/>
-`â€º` `[FEAT]` &nbsp;Â·&nbsp; [feat(approvals): add webhook verification and single-use signed approvals](https://github.com/flisk-sh/bot/pull/28)<br/>
-`â€º` `[FEAT]` &nbsp;Â·&nbsp; [feat(queue): add private founder cycle queue with leases and dead-letter](https://github.com/flisk-sh/jobs/pull/50)<br/>
-`â€º` `[FIX]` &nbsp;Â·&nbsp; [fix(auth): trust explicit origin allowlist instead of *.flisk.si wildcard](https://github.com/flisk-sh/login/pull/25)<br/>
-`â€º` `[DOCS]` &nbsp;Â·&nbsp; 49 ecosystem `SECURITY.md` / `LICENSE` / `CI` / `test/smoke.test.js` PRs across `flisk-sh/*`<br/>
+#### [`flisk-sh/flisk-template-next-app`](https://github.com/flisk-sh/flisk-template-next-app) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-next-app/pull/27)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-template-next-app/pull/25)<br/>
+
+#### [`flisk-sh/flisk-template-bati`](https://github.com/flisk-sh/flisk-template-bati) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-bati/pull/26)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-template-bati/pull/24)<br/>
+
+#### [`flisk-sh/flisk-template-adonisjs`](https://github.com/flisk-sh/flisk-template-adonisjs) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-adonisjs/pull/25)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-template-adonisjs/pull/23)<br/>
+
+#### [`flisk-sh/flisk-template-analog`](https://github.com/flisk-sh/flisk-template-analog) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-analog/pull/25)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-template-analog/pull/23)<br/>
+
+#### [`flisk-sh/flisk-template-vue`](https://github.com/flisk-sh/flisk-template-vue) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-vue/pull/27)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-template-vue/pull/25)<br/>
+
+#### [`flisk-sh/comparer`](https://github.com/flisk-sh/comparer) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/comparer/pull/22)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/comparer/pull/18)<br/>
+
+#### [`flisk-sh/command-comparer`](https://github.com/flisk-sh/command-comparer) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/command-comparer/pull/37)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/command-comparer/pull/33)<br/>
+
+#### [`flisk-sh/flisk-template-launch`](https://github.com/flisk-sh/flisk-template-launch) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-launch/pull/39)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-template-launch/pull/35)<br/>
+
+#### [`flisk-sh/roadmap`](https://github.com/flisk-sh/roadmap) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/roadmap/pull/60)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/roadmap/pull/56)<br/>
+
+#### [`flisk-sh/homebrew-tap`](https://github.com/flisk-sh/homebrew-tap) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/homebrew-tap/pull/18)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/homebrew-tap/pull/16)<br/>
+
+#### [`flisk-sh/github-organization-starter`](https://github.com/flisk-sh/github-organization-starter) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/github-organization-starter/pull/15)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/github-organization-starter/pull/13)<br/>
+
+#### [`flisk-sh/flisk-saas-starter`](https://github.com/flisk-sh/flisk-saas-starter) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-saas-starter/pull/37)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-saas-starter/pull/33)<br/>
+
+#### [`flisk-sh/flisk-restaurant-example`](https://github.com/flisk-sh/flisk-restaurant-example) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-restaurant-example/pull/91)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-restaurant-example/pull/87)<br/>
+
+#### [`flisk-sh/flisk-inference`](https://github.com/flisk-sh/flisk-inference) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-inference/pull/121)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-inference/pull/116)<br/>
+
+#### [`flisk-sh/flisk-demo-animation`](https://github.com/flisk-sh/flisk-demo-animation) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-demo-animation/pull/27)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-demo-animation/pull/24)<br/>
+
+#### [`flisk-sh/flisk-cli-starter`](https://github.com/flisk-sh/flisk-cli-starter) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-cli-starter/pull/33)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-cli-starter/pull/29)<br/>
+
+#### [`flisk-sh/flisk-auth-queue-email-example`](https://github.com/flisk-sh/flisk-auth-queue-email-example) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-auth-queue-email-example/pull/32)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-auth-queue-email-example/pull/28)<br/>
+
+#### [`flisk-sh/flisk-agent-stack`](https://github.com/flisk-sh/flisk-agent-stack) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-agent-stack/pull/27)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-agent-stack/pull/23)<br/>
+
+#### [`flisk-sh/citable`](https://github.com/flisk-sh/citable) (2 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/citable/pull/84)<br/>
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/citable/pull/77)<br/>
+
+#### [`flisk-sh/searx`](https://github.com/flisk-sh/searx) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/searx/pull/4)<br/>
+
+#### [`flisk-sh/voto`](https://github.com/flisk-sh/voto) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/voto/pull/12)<br/>
+
+#### [`flisk-sh/awesome-flisk-framework`](https://github.com/flisk-sh/awesome-flisk-framework) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/awesome-flisk-framework/pull/34)<br/>
+
+#### [`flisk-sh/awesome-rea-flisk-cases`](https://github.com/flisk-sh/awesome-rea-flisk-cases) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/awesome-rea-flisk-cases/pull/16)<br/>
+
+#### [`flisk-sh/gel-e2e`](https://github.com/flisk-sh/gel-e2e) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/gel-e2e/pull/20)<br/>
+
+#### [`flisk-sh/flisk-tools`](https://github.com/flisk-sh/flisk-tools) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-tools/pull/85)<br/>
+
+#### [`flisk-sh/flisk-sh.github.io`](https://github.com/flisk-sh/flisk-sh.github.io) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-sh.github.io/pull/68)<br/>
+
+#### [`flisk-sh/md2html`](https://github.com/flisk-sh/md2html) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/md2html/pull/26)<br/>
+
+#### [`flisk-sh/readme-score`](https://github.com/flisk-sh/readme-score) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/readme-score/pull/99)<br/>
+
+#### [`flisk-sh/vercel-store`](https://github.com/flisk-sh/vercel-store) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/vercel-store/pull/22)<br/>
+
+#### [`flisk-sh/releases`](https://github.com/flisk-sh/releases) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/releases/pull/27)<br/>
+
+#### [`flisk-sh/live-preview`](https://github.com/flisk-sh/live-preview) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/live-preview/pull/25)<br/>
+
+#### [`flisk-sh/flisk-export`](https://github.com/flisk-sh/flisk-export) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-export/pull/48)<br/>
+
+#### [`flisk-sh/flisk-emoji`](https://github.com/flisk-sh/flisk-emoji) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-emoji/pull/41)<br/>
+
+#### [`flisk-sh/create-flisk`](https://github.com/flisk-sh/create-flisk) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/create-flisk/pull/38)<br/>
+
+#### [`flisk-sh/codeql-lobster`](https://github.com/flisk-sh/codeql-lobster) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/codeql-lobster/pull/23)<br/>
+
+#### [`flisk-sh/awesome-model-training`](https://github.com/flisk-sh/awesome-model-training) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/awesome-model-training/pull/14)<br/>
+
+#### [`flisk-sh/linux2wasm`](https://github.com/flisk-sh/linux2wasm) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/linux2wasm/pull/13)<br/>
+
+#### [`flisk-sh/flisk-skills`](https://github.com/flisk-sh/flisk-skills) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-skills/pull/57)<br/>
+
+#### [`flisk-sh/flisk-service-definitions`](https://github.com/flisk-sh/flisk-service-definitions) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-service-definitions/pull/19)<br/>
+
+#### [`flisk-sh/flisk-model`](https://github.com/flisk-sh/flisk-model) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/flisk-model/pull/28)<br/>
+
+#### [`flisk-sh/videos`](https://github.com/flisk-sh/videos) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/videos/pull/7)<br/>
+
+#### [`flisk-sh/library`](https://github.com/flisk-sh/library) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/library/pull/6)<br/>
+
+#### [`flisk-sh/translate`](https://github.com/flisk-sh/translate) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/translate/pull/6)<br/>
+
+#### [`flisk-sh/demos`](https://github.com/flisk-sh/demos) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/demos/pull/21)<br/>
+
+#### [`flisk-sh/ads`](https://github.com/flisk-sh/ads) (3 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/ads/pull/12)<br/>
+`›` `[CI]` &nbsp;·&nbsp; [ci: add GitHub Actions workflow for automated checks](https://github.com/flisk-sh/ads/pull/11)<br/>
+`›` `[CHORE]` &nbsp;·&nbsp; [chore: add MIT LICENSE file](https://github.com/flisk-sh/ads/pull/10)<br/>
+
+#### [`flisk-sh/flisk.si`](https://github.com/flisk-sh/flisk.si) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk.si/pull/99)<br/>
+
+#### [`flisk-sh/flisk-ecommerce-example`](https://github.com/flisk-sh/flisk-ecommerce-example) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-ecommerce-example/pull/30)<br/>
+
+#### [`flisk-sh/flisk-marketplaces`](https://github.com/flisk-sh/flisk-marketplaces) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-marketplaces/pull/76)<br/>
+
+#### [`flisk-sh/flisk-person-crud-example`](https://github.com/flisk-sh/flisk-person-crud-example) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-person-crud-example/pull/28)<br/>
+
+#### [`flisk-sh/helpdock`](https://github.com/flisk-sh/helpdock) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/helpdock/pull/57)<br/>
+
+#### [`flisk-sh/pages`](https://github.com/flisk-sh/pages) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/pages/pull/299)<br/>
+
+#### [`flisk-sh/flisk-template-portal`](https://github.com/flisk-sh/flisk-template-portal) (1 PRs)
+`›` `[TEST]` &nbsp;·&nbsp; [test: add root smoke test suite](https://github.com/flisk-sh/flisk-template-portal/pull/18)<br/>
+
+#### [`flisk-sh/flisk-cli`](https://github.com/flisk-sh/flisk-cli) (2 PRs)
+`›` `[FIX]` &nbsp;·&nbsp; [fix(help): list maintainers command in Utilities group](https://github.com/flisk-sh/flisk-cli/pull/135)<br/>
+`›` `[FIX]` &nbsp;·&nbsp; [fix(upgrade): restore previous binary if engine backup rename fails](https://github.com/flisk-sh/flisk-cli/pull/64)<br/>
+
+#### [`flisk-sh/failedci2claude`](https://github.com/flisk-sh/failedci2claude) (1 PRs)
+`›` `[CI]` &nbsp;·&nbsp; [ci: add GitHub Actions workflow for automated checks](https://github.com/flisk-sh/failedci2claude/pull/11)<br/>
+
+#### [`flisk-sh/cogito`](https://github.com/flisk-sh/cogito) (1 PRs)
+`›` `[CI]` &nbsp;·&nbsp; [ci: add GitHub Actions workflow for automated checks](https://github.com/flisk-sh/cogito/pull/6)<br/>
+
+#### [`flisk-sh/founder`](https://github.com/flisk-sh/founder) (2 PRs)
+`›` `[CI]` &nbsp;·&nbsp; [ci: add GitHub Actions workflow for automated checks](https://github.com/flisk-sh/founder/pull/34)<br/>
+`›` `[CHORE]` &nbsp;·&nbsp; [chore: add MIT LICENSE file](https://github.com/flisk-sh/founder/pull/33)<br/>
+
+#### [`flisk-sh/skill-news`](https://github.com/flisk-sh/skill-news) (1 PRs)
+`›` `[CHORE]` &nbsp;·&nbsp; [chore: add MIT LICENSE file](https://github.com/flisk-sh/skill-news/pull/8)<br/>
+
+#### [`flisk-sh/maps`](https://github.com/flisk-sh/maps) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/maps/pull/28)<br/>
+
+#### [`flisk-sh/search`](https://github.com/flisk-sh/search) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/search/pull/21)<br/>
+
+#### [`flisk-sh/grow`](https://github.com/flisk-sh/grow) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/grow/pull/150)<br/>
+
+#### [`flisk-sh/gardener`](https://github.com/flisk-sh/gardener) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/gardener/pull/52)<br/>
+
+#### [`flisk-sh/traces`](https://github.com/flisk-sh/traces) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/traces/pull/31)<br/>
+
+#### [`flisk-sh/brain`](https://github.com/flisk-sh/brain) (1 PRs)
+`›` `[DOCS]` &nbsp;·&nbsp; [docs: add SECURITY.md vulnerability reporting policy](https://github.com/flisk-sh/brain/pull/44)<br/>
+
+#### [`flisk-sh/bot`](https://github.com/flisk-sh/bot) (1 PRs)
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(approvals): add webhook verification and single-use signed approvals](https://github.com/flisk-sh/bot/pull/28)<br/>
+
+#### [`flisk-sh/jobs`](https://github.com/flisk-sh/jobs) (1 PRs)
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(queue): add private founder cycle queue with leases and dead-letter](https://github.com/flisk-sh/jobs/pull/50)<br/>
+
+#### [`flisk-sh/login`](https://github.com/flisk-sh/login) (1 PRs)
+`›` `[FIX]` &nbsp;·&nbsp; [fix(auth): trust explicit origin allowlist instead of *.flisk.si wildcard](https://github.com/flisk-sh/login/pull/25)<br/>
+
+#### [`flisk-sh/chat`](https://github.com/flisk-sh/chat) (11 PRs)
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Notion plugin command parser](https://github.com/flisk-sh/chat/pull/566)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Slack plugin command parser](https://github.com/flisk-sh/chat/pull/565)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement GitHub plugin command parser](https://github.com/flisk-sh/chat/pull/564)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Linear plugin command parser](https://github.com/flisk-sh/chat/pull/563)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Google Drive plugin command parser](https://github.com/flisk-sh/chat/pull/562)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement GIF or video trim (studio.trim-media)](https://github.com/flisk-sh/chat/pull/561)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Upscale a photo (studio.upscale)](https://github.com/flisk-sh/chat/pull/560)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Blur or erase an object (studio.blur-erase)](https://github.com/flisk-sh/chat/pull/559)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Photo to PDF (studio.photo-to-pdf)](https://github.com/flisk-sh/chat/pull/558)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Split or extract PDF pages (studio.split-pdf)](https://github.com/flisk-sh/chat/pull/557)<br/>
+`›` `[FEAT]` &nbsp;·&nbsp; [feat(plugins): implement Reorder or delete PDF pages (studio.reorder-pdf)](https://github.com/flisk-sh/chat/pull/556)<br/>
+
+
 #### [`flisk-sh/flisk`](https://github.com/flisk-sh/flisk) (88 Merged in Core)
 `â€º` `[FEAT]` &nbsp;Â·&nbsp; [feat(json): report specific error codes for named FliskError types (#3849)](https://github.com/flisk-sh/flisk/pull/4909)<br/>
 `â€º` `[FIX]` &nbsp;Â·&nbsp; [fix(config): suggest closest matching key on unknown service.json field (#5144)](https://github.com/flisk-sh/flisk/pull/5164)<br/>
