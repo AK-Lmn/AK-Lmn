@@ -10,6 +10,33 @@ Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintai
 
 These links record PRs opened during the speedrun. Merge status is tracked separately.
 
+- [flisk-sh/create-flisk #46](https://github.com/flisk-sh/create-flisk/pull/46)
+- [flisk-sh/create-flisk #47](https://github.com/flisk-sh/create-flisk/pull/47)
+- [flisk-sh/flisk-cli #240](https://github.com/flisk-sh/flisk-cli/pull/240)
+- [flisk-sh/flisk-cli #241](https://github.com/flisk-sh/flisk-cli/pull/241)
+- [flisk-sh/flisk-cli #242](https://github.com/flisk-sh/flisk-cli/pull/242)
+
+- [flisk-sh/flisk-person-crud-example #33](https://github.com/flisk-sh/flisk-person-crud-example/pull/33)
+- [flisk-sh/grow #156](https://github.com/flisk-sh/grow/pull/156)
+- [flisk-sh/fliskos #198](https://github.com/flisk-sh/fliskos/pull/198)
+- [flisk-sh/flisk-thor-storefront #35](https://github.com/flisk-sh/flisk-thor-storefront/pull/35)
+- [flisk-sh/flisk-ecommerce-example #35](https://github.com/flisk-sh/flisk-ecommerce-example/pull/35)
+- [flisk-sh/flisk-saas-starter #42](https://github.com/flisk-sh/flisk-saas-starter/pull/42)
+- [flisk-sh/flisk-import #125](https://github.com/flisk-sh/flisk-import/pull/125)
+- [flisk-sh/create-flisk #45](https://github.com/flisk-sh/create-flisk/pull/45)
+- [flisk-sh/learn #68](https://github.com/flisk-sh/learn/pull/68)
+- [flisk-sh/flisk-example #57](https://github.com/flisk-sh/flisk-example/pull/57)
+- [flisk-sh/analytics #99](https://github.com/flisk-sh/analytics/pull/99)
+- [flisk-sh/host #112](https://github.com/flisk-sh/host/pull/112)
+- [flisk-sh/grow #157](https://github.com/flisk-sh/grow/pull/157)
+- [flisk-sh/learn #69](https://github.com/flisk-sh/learn/pull/69)
+- [flisk-sh/analytics #100](https://github.com/flisk-sh/analytics/pull/100)
+- [flisk-sh/learn #70](https://github.com/flisk-sh/learn/pull/70)
+
+- [flisk-sh/analytics #98](https://github.com/flisk-sh/analytics/pull/98)
+- [flisk-sh/host #111](https://github.com/flisk-sh/host/pull/111)
+- [flisk-sh/grow #155](https://github.com/flisk-sh/grow/pull/155)
+
 - [flisk-sh/flisk-cli #232](https://github.com/flisk-sh/flisk-cli/pull/232)
 - [flisk-sh/flisk-cli #233](https://github.com/flisk-sh/flisk-cli/pull/233)
 - [flisk-sh/flisk-cli #234](https://github.com/flisk-sh/flisk-cli/pull/234)
