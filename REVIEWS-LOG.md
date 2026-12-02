@@ -5,6 +5,14 @@ PRs I have reviewed as a maintainer / reviewer — **200+ reviews** as of 01 Dec
 Companion to [PR-LOG.md](PR-LOG.md) — the log of PRs I authored and merged.
 
 ---
+
+[CHANGES_REQUESTED] [Pages #296](https://github.com/flisk-sh/pages/pull/296#pullrequestreview-6149072264) · CRLF action test failures and missing DCO signoffs.<br/>
+
+#### Flisk tools review (02 Dec 2026)
+`›` `[CHANGES_REQUESTED]` &nbsp;·&nbsp; [fix(web): cap search query words and add edge caching to improve latency](https://github.com/flisk-sh/flisk-tools/pull/83#pullrequestreview-6153110990) · DCO signoffs missing; deployed latency acceptance remains unverified.<br/>
+
+#### Games review (02 Dec 2026)
+`›` `[CHANGES_REQUESTED]` &nbsp;·&nbsp; [Add 14 NexoArcade browser games](https://github.com/flisk-sh/games/pull/8#pullrequestreview-6148946483) · DCO signoff missing on both commits.<br/>
 #### `flisk-sh` Ecosystem (Recent Reviews: 29 Nov – 01 Dec 2026)
 `›` `[CHANGES_REQUESTED]` &nbsp;·&nbsp; [fix(router): return 404 for dot-directories like /.well-known/](https://github.com/flisk-sh/gardener/pull/44)<br/>
 `›` `[APPROVED]` &nbsp;·&nbsp; [fix(cli): treat lowercase error lines as exporter input errors](https://github.com/flisk-sh/flisk-cli/pull/136)<br/>
