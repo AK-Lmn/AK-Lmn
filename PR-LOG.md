@@ -1,10 +1,86 @@
 # Merged PR Log
 
-External open-source contributions — 157 merged PRs documented here, across the Flisk, XERJ, Quay, DevBoard and other ecosystems.
+External open-source contributions documented here, across the Flisk, XERJ, Quay, DevBoard and other ecosystems.
 
-Total merged PRs across all repositories (including my own projects like LibriQ): **297** merged (**429** total authored) as of 01 Dec 2026, per GitHub.
+Total merged PRs across all repositories (including my own projects like LibriQ): **399** merged (**527** total authored) as of 03 Dec 2026, per the authenticated GitHub account.
 
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintainer / reviewer.
+
+## Flisk PRs merged on 03 Dec 2026
+
+71 merges verified on GitHub since midnight in Manila.
+
+- [flisk-sh/flisk-auth-queue-email-example #34](https://github.com/flisk-sh/flisk-auth-queue-email-example/pull/34) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-ecommerce-example #33](https://github.com/flisk-sh/flisk-ecommerce-example/pull/33) — docs: add GitHub issue forms
+- [flisk-sh/readme-score #104](https://github.com/flisk-sh/readme-score/pull/104) — docs: add issue and pull request templates
+- [flisk-sh/flisk-demo-animation #34](https://github.com/flisk-sh/flisk-demo-animation/pull/34) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-person-crud-example #33](https://github.com/flisk-sh/flisk-person-crud-example/pull/33) — ci: configure weekly dependency updates
+- [flisk-sh/flisk-saas-starter #42](https://github.com/flisk-sh/flisk-saas-starter/pull/42) — ci: configure weekly dependency updates
+- [flisk-sh/fliskos #197](https://github.com/flisk-sh/fliskos/pull/197) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-auth-queue-email-example #33](https://github.com/flisk-sh/flisk-auth-queue-email-example/pull/33) — docs: add GitHub issue forms
+- [flisk-sh/ranker #94](https://github.com/flisk-sh/ranker/pull/94) — ci: group weekly GitHub Actions updates
+- [flisk-sh/flisk-user-management #32](https://github.com/flisk-sh/flisk-user-management/pull/32) — docs: add GitHub issue forms
+- [flisk-sh/flisk-user-management #34](https://github.com/flisk-sh/flisk-user-management/pull/34) — test: add root repository smoke checks
+- [flisk-sh/flisk-erp-system #31](https://github.com/flisk-sh/flisk-erp-system/pull/31) — docs: add GitHub issue forms
+- [flisk-sh/flisk-erp-system #33](https://github.com/flisk-sh/flisk-erp-system/pull/33) — test: add root repository smoke checks
+- [flisk-sh/readme-diagram #40](https://github.com/flisk-sh/readme-diagram/pull/40) — docs: add issue forms and private reporting link
+- [flisk-sh/flisk-import #125](https://github.com/flisk-sh/flisk-import/pull/125) — ci: configure weekly dependency updates
+- [flisk-sh/flisk-ecommerce-example #35](https://github.com/flisk-sh/flisk-ecommerce-example/pull/35) — ci: configure weekly dependency updates
+- [flisk-sh/flisk-example #55](https://github.com/flisk-sh/flisk-example/pull/55) — docs: add GitHub issue forms
+- [flisk-sh/host #111](https://github.com/flisk-sh/host/pull/111) — chore(package): document package metadata
+- [flisk-sh/grow #156](https://github.com/flisk-sh/grow/pull/156) — ci: configure weekly dependency updates
+- [flisk-sh/grow #157](https://github.com/flisk-sh/grow/pull/157) — chore(worker): enable sampled observability
+- [flisk-sh/analytics #98](https://github.com/flisk-sh/analytics/pull/98) — chore(package): document runtime and license metadata
+- [flisk-sh/awesome-flisk-framework #45](https://github.com/flisk-sh/awesome-flisk-framework/pull/45) — docs: add GitHub issue forms
+- [flisk-sh/jobs #60](https://github.com/flisk-sh/jobs/pull/60) — docs: add issue forms and private reporting link
+- [flisk-sh/flisk-person-crud-example #32](https://github.com/flisk-sh/flisk-person-crud-example/pull/32) — docs: add GitHub issue forms
+- [flisk-sh/flisk-thor-storefront #33](https://github.com/flisk-sh/flisk-thor-storefront/pull/33) — docs: add GitHub issue forms
+- [flisk-sh/flisk-thor-storefront #34](https://github.com/flisk-sh/flisk-thor-storefront/pull/34) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-thor-storefront #35](https://github.com/flisk-sh/flisk-thor-storefront/pull/35) — ci: configure weekly dependency updates
+- [flisk-sh/flisk-saas-starter #39](https://github.com/flisk-sh/flisk-saas-starter/pull/39) — docs: clarify that demo checkout does not charge money
+- [flisk-sh/flisk-saas-starter #40](https://github.com/flisk-sh/flisk-saas-starter/pull/40) — docs: add GitHub issue forms
+- [flisk-sh/flisk-saas-starter #41](https://github.com/flisk-sh/flisk-saas-starter/pull/41) — docs: add contributor setup and verification guide
+- [flisk-sh/fliskos #196](https://github.com/flisk-sh/fliskos/pull/196) — docs: add GitHub issue forms
+- [flisk-sh/fliskos #198](https://github.com/flisk-sh/fliskos/pull/198) — ci: configure weekly dependency updates
+- [flisk-sh/learn #68](https://github.com/flisk-sh/learn/pull/68) — ci: configure weekly dependency updates
+- [flisk-sh/flisk-ecommerce-example #34](https://github.com/flisk-sh/flisk-ecommerce-example/pull/34) — docs: add contributor setup and verification guide
+- [flisk-sh/grow #155](https://github.com/flisk-sh/grow/pull/155) — chore(package): document package metadata
+- [flisk-sh/releases #31](https://github.com/flisk-sh/releases/pull/31) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-example #56](https://github.com/flisk-sh/flisk-example/pull/56) — docs: add contributor setup and verification guide
+- [flisk-sh/bot #35](https://github.com/flisk-sh/bot/pull/35) — fix(seo): cache the Bot sitemap for five minutes
+- [flisk-sh/founder #34](https://github.com/flisk-sh/founder/pull/34) — ci: add GitHub Actions workflow for automated checks
+- [flisk-sh/citable #84](https://github.com/flisk-sh/citable/pull/84) — test: add root smoke test suite
+- [flisk-sh/citable #85](https://github.com/flisk-sh/citable/pull/85) — fix(cache): cache robots.txt for one day
+- [flisk-sh/citable #87](https://github.com/flisk-sh/citable/pull/87) — fix(lint): exclude the generated Citable video by path
+- [flisk-sh/flisk-template-launch #35](https://github.com/flisk-sh/flisk-template-launch/pull/35) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/flisk-template-launch #39](https://github.com/flisk-sh/flisk-template-launch/pull/39) — test: add root smoke test suite
+- [flisk-sh/flisk-template-launch #44](https://github.com/flisk-sh/flisk-template-launch/pull/44) — Fix Launch rename on Windows and format generated settings
+- [flisk-sh/readme-score #99](https://github.com/flisk-sh/readme-score/pull/99) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/awesome-flisk-framework #43](https://github.com/flisk-sh/awesome-flisk-framework/pull/43) — docs: repair four official Flisk links
+- [flisk-sh/flisk-skills #57](https://github.com/flisk-sh/flisk-skills/pull/57) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/flisk-auth-queue-email-example #28](https://github.com/flisk-sh/flisk-auth-queue-email-example/pull/28) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/flisk-auth-queue-email-example #32](https://github.com/flisk-sh/flisk-auth-queue-email-example/pull/32) — test: add root smoke test suite
+- [flisk-sh/flisk-demo-animation #24](https://github.com/flisk-sh/flisk-demo-animation/pull/24) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/flisk-demo-animation #27](https://github.com/flisk-sh/flisk-demo-animation/pull/27) — test: add root smoke test suite
+- [flisk-sh/ranker #92](https://github.com/flisk-sh/ranker/pull/92) — fix(cache): revalidate the public Ranker home page
+- [flisk-sh/flisk-user-management #33](https://github.com/flisk-sh/flisk-user-management/pull/33) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-erp-system #32](https://github.com/flisk-sh/flisk-erp-system/pull/32) — docs: add contributor setup and verification guide
+- [flisk-sh/flisk-person-crud-example #28](https://github.com/flisk-sh/flisk-person-crud-example/pull/28) — test: add root smoke test suite
+- [flisk-sh/flisk-person-crud-example #31](https://github.com/flisk-sh/flisk-person-crud-example/pull/31) — test: cover person list cache invalidation
+- [flisk-sh/flisk-saas-starter #33](https://github.com/flisk-sh/flisk-saas-starter/pull/33) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/flisk-saas-starter #37](https://github.com/flisk-sh/flisk-saas-starter/pull/37) — test: add root smoke test suite
+- [flisk-sh/grow #153](https://github.com/flisk-sh/grow/pull/153) — fix(cache): revalidate public Grow home pages
+- [flisk-sh/analytics #95](https://github.com/flisk-sh/analytics/pull/95) — fix(cache): revalidate the public Analytics landing page
+- [flisk-sh/analytics #97](https://github.com/flisk-sh/analytics/pull/97) — Add the Flisk touch icon to Analytics
+- [flisk-sh/learn #66](https://github.com/flisk-sh/learn/pull/66) — fix(web): serve a lightweight Learn 404
+- [flisk-sh/learn #67](https://github.com/flisk-sh/learn/pull/67) — fix(cache): cache the signed-out Learn home page
+- [flisk-sh/create-flisk #38](https://github.com/flisk-sh/create-flisk/pull/38) — docs: add SECURITY.md vulnerability reporting policy
+- [flisk-sh/flisk-cli #221](https://github.com/flisk-sh/flisk-cli/pull/221) — fix(cli): use resource counts consistently in stacks
+- [flisk-sh/flisk-cli #227](https://github.com/flisk-sh/flisk-cli/pull/227) — docs: remove stale report and broken Flisk CLI PR links
+- [flisk-sh/flisk-cli #228](https://github.com/flisk-sh/flisk-cli/pull/228) — docs: repair contributor prompts and guard against old repository links
+- [flisk-sh/flisk-cli #234](https://github.com/flisk-sh/flisk-cli/pull/234) — docs: remove stale Trendshift badges from translations
+- [flisk-sh/demos #21](https://github.com/flisk-sh/demos/pull/21) — test: add root smoke test suite
+- [flisk-sh/chat #796](https://github.com/flisk-sh/chat/pull/796) — Make published page links easier to tap on mobile
 
 ## Recent Flisk PR submissions
 
