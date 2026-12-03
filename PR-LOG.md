@@ -6,6 +6,20 @@ Total merged PRs across all repositories (including my own projects like LibriQ)
 
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintainer / reviewer.
 
+## Flisk maintainer reviews (03 Dec 2026)
+
+- [flisk-sh/flisk-cli #261](https://github.com/flisk-sh/flisk-cli/pull/261#pullrequestreview-6171769411) · Changes requested · Windows Python stdout encoding.
+- [flisk-sh/flisk-cli #260](https://github.com/flisk-sh/flisk-cli/pull/260#pullrequestreview-6171793788) · Changes requested · partial fix would close the wider links issue.
+- [flisk-sh/flisk-cli #259](https://github.com/flisk-sh/flisk-cli/pull/259#pullrequestreview-6171798839) · Changes requested · SonarCloud and missing DCO signoffs.
+- [flisk-sh/flisk-cli #244](https://github.com/flisk-sh/flisk-cli/pull/244#pullrequestreview-6171793473) · Changes requested · Windows path fixtures.
+- [flisk-sh/flisk-cli #243](https://github.com/flisk-sh/flisk-cli/pull/243#pullrequestreview-6171793929) · Changes requested · existing Python re-registration fails in CI.
+- [flisk-sh/badges #19](https://github.com/flisk-sh/badges/pull/19#pullrequestreview-6171793732) · Approved · matching GEL pins; 35 local tests passed.
+- [flisk-sh/learn #75](https://github.com/flisk-sh/learn/pull/75#pullrequestreview-6171793396) · Changes requested · security.txt expiry blocks test and GEL.
+- [flisk-sh/founder #45](https://github.com/flisk-sh/founder/pull/45#pullrequestreview-6171794304) · Approved · matching GEL pins; 62 local tests passed.
+- [flisk-sh/failedci2claude #18](https://github.com/flisk-sh/failedci2claude/pull/18#pullrequestreview-6171793920) · Approved · matching GEL pins; hosted checks passed.
+- [flisk-sh/grow #163](https://github.com/flisk-sh/grow/pull/163#pullrequestreview-6171793848) · Changes requested · security.txt expiry blocks test and GEL.
+- [flisk-sh/searx #9](https://github.com/flisk-sh/searx/pull/9#pullrequestreview-6171793843) · Approved · matching GEL pins; hosted image and gate check passed.
+
 ## Flisk PRs merged on 03 Dec 2026
 
 71 merges verified on GitHub since midnight in Manila.
