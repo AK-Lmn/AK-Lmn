@@ -86,6 +86,10 @@ Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintai
 
 These links record PRs opened during the speedrun. Merge status is tracked separately.
 
+- [flisk-sh/flisk-saas-starter #63](https://github.com/flisk-sh/flisk-saas-starter/pull/63)
+- [flisk-sh/flisk-saas-starter #64](https://github.com/flisk-sh/flisk-saas-starter/pull/64)
+- [flisk-sh/flisk-saas-starter #65](https://github.com/flisk-sh/flisk-saas-starter/pull/65)
+
 - [flisk-sh/create-flisk #46](https://github.com/flisk-sh/create-flisk/pull/46)
 - [flisk-sh/create-flisk #47](https://github.com/flisk-sh/create-flisk/pull/47)
 - [flisk-sh/flisk-cli #240](https://github.com/flisk-sh/flisk-cli/pull/240)
