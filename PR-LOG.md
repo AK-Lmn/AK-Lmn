@@ -641,3 +641,9 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 - [search #64](https://github.com/flisk-sh/search/pull/64) closes [#59](https://github.com/flisk-sh/search/issues/59). Keep embed document language independent of previous requests.
 - [chat #860](https://github.com/flisk-sh/chat/pull/860) closes [#849](https://github.com/flisk-sh/chat/issues/849). Show an exit code for silent command failures.
 - [chat #861](https://github.com/flisk-sh/chat/pull/861) closes [#847](https://github.com/flisk-sh/chat/issues/847). Improve widget card text contrast across themes.
+
+## Flisk fixes submitted on 05 Dec 2026
+
+- [chat #862](https://github.com/flisk-sh/chat/pull/862) closes [#846](https://github.com/flisk-sh/chat/issues/846). Find renamed chats in sidebar and history search.
+- [founder #57](https://github.com/flisk-sh/founder/pull/57) closes [#53](https://github.com/flisk-sh/founder/issues/53). Show a retry banner and clear failed sign-in state.
+- [founder #58](https://github.com/flisk-sh/founder/pull/58) closes [#49](https://github.com/flisk-sh/founder/issues/49). Show business load errors and allow retry.
