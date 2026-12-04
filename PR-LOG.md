@@ -618,3 +618,16 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 
 - [Chat #839](https://github.com/flisk-sh/chat/pull/839#pullrequestreview-6191154062) · Changes requested for missing DCO signoff. Chromium verified both layouts.
 - [Chat #771](https://github.com/flisk-sh/chat/pull/771#pullrequestreview-6191154364) · Changes requested because the classic notice disappears after file reads. Reproduced in Chromium.
+
+## Flisk fixes submitted on 04 Dec 2026
+
+- [Connectors #302](https://github.com/flisk-sh/connectors/pull/302) closes [#297](https://github.com/flisk-sh/connectors/issues/297). Document forecast humidity and hourly data.
+- [Connectors #303](https://github.com/flisk-sh/connectors/pull/303) closes [#298](https://github.com/flisk-sh/connectors/issues/298). Correct Studio comparison documentation.
+- [Connectors #304](https://github.com/flisk-sh/connectors/pull/304) closes [#299](https://github.com/flisk-sh/connectors/issues/299). Document the required kind field.
+- [Connectors #305](https://github.com/flisk-sh/connectors/pull/305) closes [#300](https://github.com/flisk-sh/connectors/issues/300). Support checkout paths containing spaces.
+- [Search #63](https://github.com/flisk-sh/search/pull/63) closes [#58](https://github.com/flisk-sh/search/issues/58). Credit OpenStreetMap on map previews.
+- [Search #62](https://github.com/flisk-sh/search/pull/62) closes [#60](https://github.com/flisk-sh/search/issues/60). Label result navigation and restore heading hierarchy.
+- [Chat #858](https://github.com/flisk-sh/chat/pull/858) closes [#852](https://github.com/flisk-sh/chat/issues/852). Name the disconnected connector in Settings.
+- [CLI #370](https://github.com/flisk-sh/flisk-cli/pull/370) closes [#358](https://github.com/flisk-sh/flisk-cli/issues/358). Align Makefile regression tests with current targets.
+- [CLI #371](https://github.com/flisk-sh/flisk-cli/pull/371) closes [#359](https://github.com/flisk-sh/flisk-cli/issues/359). Install pre-commit and pre-push hooks.
+- [CLI #372](https://github.com/flisk-sh/flisk-cli/pull/372) closes [#365](https://github.com/flisk-sh/flisk-cli/issues/365). Show one help screen for standalone root options.
