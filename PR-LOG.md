@@ -613,3 +613,8 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 `›` [`homayounmmdy/Lingoo`](https://github.com/homayounmmdy/Lingoo) &nbsp;·&nbsp; `[CONTRIB]` &nbsp;·&nbsp; [Add entry for 'waiter' in level-based words JSON](https://github.com/homayounmmdy/Lingoo/pull/81)<br/>
 `›` [`sajansonkar-cmd/Mr-share`](https://github.com/sajansonkar-cmd/Mr-share) &nbsp;·&nbsp; `[FEAT]` &nbsp;·&nbsp; [feat: redesign landing page for modern visual hierarchy](https://github.com/sajansonkar-cmd/Mr-share/pull/11)<br/>
 `›` [`Harsh-vardhan09/AthLead`](https://github.com/Harsh-vardhan09/AthLead) &nbsp;·&nbsp; `[FEAT]` &nbsp;·&nbsp; [feat: add range hints and helper text to score input fields](https://github.com/Harsh-vardhan09/AthLead/pull/63)<br/>
+
+## Chat maintainer reviews (04 Dec 2026)
+
+- [Chat #839](https://github.com/flisk-sh/chat/pull/839#pullrequestreview-6191154062) · Changes requested for missing DCO signoff. Chromium verified both layouts.
+- [Chat #771](https://github.com/flisk-sh/chat/pull/771#pullrequestreview-6191154364) · Changes requested because the classic notice disappears after file reads. Reproduced in Chromium.

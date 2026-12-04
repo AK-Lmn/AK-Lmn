@@ -120,3 +120,8 @@ Companion to [PR-LOG.md](PR-LOG.md) — the log of PRs I authored and merged.
 #### [`flisk-sh/flisk-docker-compose-example`](https://github.com/flisk-sh/flisk-docker-compose-example) (2 reviewed)
 `›` `[MERGED]` &nbsp;·&nbsp; [chore(deps): bump actions/setup-node from 4 to 7](https://github.com/flisk-sh/flisk-docker-compose-example/pull/16)<br/>
 `›` `[MERGED]` &nbsp;·&nbsp; [chore(deps): bump actions/checkout from 4 to 7](https://github.com/flisk-sh/flisk-docker-compose-example/pull/15)<br/>
+
+## Chat maintainer reviews (04 Dec 2026)
+
+- [Chat #839](https://github.com/flisk-sh/chat/pull/839#pullrequestreview-6191154062) · Changes requested for missing DCO signoff. Chromium verified both layouts.
+- [Chat #771](https://github.com/flisk-sh/chat/pull/771#pullrequestreview-6191154364) · Changes requested because the classic notice disappears after file reads. Reproduced in Chromium.
