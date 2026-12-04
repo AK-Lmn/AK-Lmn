@@ -639,3 +639,5 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 - [flisk-cli #374](https://github.com/flisk-sh/flisk-cli/pull/374) closes [#350](https://github.com/flisk-sh/flisk-cli/issues/350). Show user-level next steps for global installs.
 - [flisk-cli #375](https://github.com/flisk-sh/flisk-cli/pull/375) closes [#357](https://github.com/flisk-sh/flisk-cli/issues/357). Scan runtime directories and count whole audit markers.
 - [search #64](https://github.com/flisk-sh/search/pull/64) closes [#59](https://github.com/flisk-sh/search/issues/59). Keep embed document language independent of previous requests.
+- [chat #860](https://github.com/flisk-sh/chat/pull/860) closes [#849](https://github.com/flisk-sh/chat/issues/849). Show an exit code for silent command failures.
+- [chat #861](https://github.com/flisk-sh/chat/pull/861) closes [#847](https://github.com/flisk-sh/chat/issues/847). Improve widget card text contrast across themes.
