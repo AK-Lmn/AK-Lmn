@@ -631,3 +631,11 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 - [CLI #370](https://github.com/flisk-sh/flisk-cli/pull/370) closes [#358](https://github.com/flisk-sh/flisk-cli/issues/358). Align Makefile regression tests with current targets.
 - [CLI #371](https://github.com/flisk-sh/flisk-cli/pull/371) closes [#359](https://github.com/flisk-sh/flisk-cli/issues/359). Install pre-commit and pre-push hooks.
 - [CLI #372](https://github.com/flisk-sh/flisk-cli/pull/372) closes [#365](https://github.com/flisk-sh/flisk-cli/issues/365). Show one help screen for standalone root options.
+
+## More Flisk fixes submitted on 04 Dec 2026
+
+- [connectors #306](https://github.com/flisk-sh/connectors/pull/306) closes [#295](https://github.com/flisk-sh/connectors/issues/295). Align README action counts with the Connector catalog.
+- [flisk-cli #373](https://github.com/flisk-sh/flisk-cli/pull/373) closes [#360](https://github.com/flisk-sh/flisk-cli/issues/360). Document the parked package backfill workflow.
+- [flisk-cli #374](https://github.com/flisk-sh/flisk-cli/pull/374) closes [#350](https://github.com/flisk-sh/flisk-cli/issues/350). Show user-level next steps for global installs.
+- [flisk-cli #375](https://github.com/flisk-sh/flisk-cli/pull/375) closes [#357](https://github.com/flisk-sh/flisk-cli/issues/357). Scan runtime directories and count whole audit markers.
+- [search #64](https://github.com/flisk-sh/search/pull/64) closes [#59](https://github.com/flisk-sh/search/issues/59). Keep embed document language independent of previous requests.
