@@ -647,3 +647,6 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 - [chat #862](https://github.com/flisk-sh/chat/pull/862) closes [#846](https://github.com/flisk-sh/chat/issues/846). Find renamed chats in sidebar and history search.
 - [founder #57](https://github.com/flisk-sh/founder/pull/57) closes [#53](https://github.com/flisk-sh/founder/issues/53). Show a retry banner and clear failed sign-in state.
 - [founder #58](https://github.com/flisk-sh/founder/pull/58) closes [#49](https://github.com/flisk-sh/founder/issues/49). Show business load errors and allow retry.
+- [flisk-cli #376](https://github.com/flisk-sh/flisk-cli/pull/376) closes [#362](https://github.com/flisk-sh/flisk-cli/issues/362). Validate demo reset arguments and print help before cleanup.
+- [flisk-cli #377](https://github.com/flisk-sh/flisk-cli/pull/377) closes [#337](https://github.com/flisk-sh/flisk-cli/issues/337). Show package download hints only for package runner failures during export.
+- [chat #864](https://github.com/flisk-sh/chat/pull/864) closes [#851](https://github.com/flisk-sh/chat/issues/851). Warn when the browser blocks vault storage instead of claiming the key is saved.
