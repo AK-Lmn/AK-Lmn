@@ -656,3 +656,6 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 - [pages #311](https://github.com/flisk-sh/pages/pull/311) closes [#236](https://github.com/flisk-sh/pages/issues/236). Remove 3 MB demo.mp4 from static folder and enforce 1 MB tracked file limit.
 - [analytics #105](https://github.com/flisk-sh/analytics/pull/105) closes [#30](https://github.com/flisk-sh/analytics/issues/30). Add dark mode support via color-scheme light dark and prefers-color-scheme: dark.
 - [learn #77](https://github.com/flisk-sh/learn/pull/77) closes [#31](https://github.com/flisk-sh/learn/issues/31). Declare color-scheme light dark and prefers-color-scheme: dark.
+| [create-flisk#53](https://github.com/flisk-sh/create-flisk/pull/53) | fix(test): pass shell on win32 in package.test.mjs | Open |
+| [learn#78](https://github.com/flisk-sh/learn/pull/78) | fix(security): bump security.txt Expires to 2028-06-01 | Open |
+| [grow#167](https://github.com/flisk-sh/grow/pull/167) | fix(security): bump security.txt Expires to 2028-06-01 | Open |
