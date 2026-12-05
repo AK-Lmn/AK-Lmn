@@ -2,7 +2,7 @@
 
 External open-source contributions documented here, across the Flisk, XERJ, Quay, DevBoard and other ecosystems.
 
-Total merged PRs across all repositories (including my own projects like LibriQ): **399** merged (**527** total authored) as of 03 Dec 2026, per the authenticated GitHub account.
+Total merged PRs across all repositories (including my own projects like LibriQ): **451** merged (**610** total authored) as of 05 Dec 2026, per the authenticated GitHub account.
 
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintainer / reviewer.
 
@@ -650,3 +650,9 @@ Maintainer review (2026-12-02): [flisk-sh/pages #296](https://github.com/flisk-s
 - [flisk-cli #376](https://github.com/flisk-sh/flisk-cli/pull/376) closes [#362](https://github.com/flisk-sh/flisk-cli/issues/362). Validate demo reset arguments and print help before cleanup.
 - [flisk-cli #377](https://github.com/flisk-sh/flisk-cli/pull/377) closes [#337](https://github.com/flisk-sh/flisk-cli/issues/337). Show package download hints only for package runner failures during export.
 - [chat #864](https://github.com/flisk-sh/chat/pull/864) closes [#851](https://github.com/flisk-sh/chat/issues/851). Warn when the browser blocks vault storage instead of claiming the key is saved.
+- [create-flisk #51](https://github.com/flisk-sh/create-flisk/pull/51) closes [#11](https://github.com/flisk-sh/create-flisk/issues/11). Align README Tech Stack versions with package-lock.json.
+- [helpdock #67](https://github.com/flisk-sh/helpdock/pull/67) closes [#35](https://github.com/flisk-sh/helpdock/issues/35). Remove 4.3 MB demo.gif from docs and add file size and dead-link checks.
+- [create-flisk #52](https://github.com/flisk-sh/create-flisk/pull/52) closes [#12](https://github.com/flisk-sh/create-flisk/issues/12). Build pages workflow on pull requests without deploying.
+- [pages #311](https://github.com/flisk-sh/pages/pull/311) closes [#236](https://github.com/flisk-sh/pages/issues/236). Remove 3 MB demo.mp4 from static folder and enforce 1 MB tracked file limit.
+- [analytics #105](https://github.com/flisk-sh/analytics/pull/105) closes [#30](https://github.com/flisk-sh/analytics/issues/30). Add dark mode support via color-scheme light dark and prefers-color-scheme: dark.
+- [learn #77](https://github.com/flisk-sh/learn/pull/77) closes [#31](https://github.com/flisk-sh/learn/issues/31). Declare color-scheme light dark and prefers-color-scheme: dark.
