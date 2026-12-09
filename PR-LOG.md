@@ -6,6 +6,16 @@ Total merged PRs across all repositories (including my own projects like LibriQ)
 
 Companion: [REVIEWS-LOG.md](REVIEWS-LOG.md) — PRs I have reviewed as a maintainer / reviewer.
 
+## Flisk PRs opened (09 Dec 2026)
+
+- `flisk-cli`: [#671](https://github.com/flisk-sh/flisk-cli/pull/671), [#672](https://github.com/flisk-sh/flisk-cli/pull/672), [#673](https://github.com/flisk-sh/flisk-cli/pull/673), [#674](https://github.com/flisk-sh/flisk-cli/pull/674), [#676](https://github.com/flisk-sh/flisk-cli/pull/676), [#677](https://github.com/flisk-sh/flisk-cli/pull/677), [#678](https://github.com/flisk-sh/flisk-cli/pull/678), [#679](https://github.com/flisk-sh/flisk-cli/pull/679), [#680](https://github.com/flisk-sh/flisk-cli/pull/680), [#681](https://github.com/flisk-sh/flisk-cli/pull/681), [#682](https://github.com/flisk-sh/flisk-cli/pull/682), [#683](https://github.com/flisk-sh/flisk-cli/pull/683), [#684](https://github.com/flisk-sh/flisk-cli/pull/684), [#685](https://github.com/flisk-sh/flisk-cli/pull/685), [#686](https://github.com/flisk-sh/flisk-cli/pull/686), [#687](https://github.com/flisk-sh/flisk-cli/pull/687), [#688](https://github.com/flisk-sh/flisk-cli/pull/688).
+- `flisk-inference`: [#175](https://github.com/flisk-sh/flisk-inference/pull/175), [#176](https://github.com/flisk-sh/flisk-inference/pull/176), [#177](https://github.com/flisk-sh/flisk-inference/pull/177), [#178](https://github.com/flisk-sh/flisk-inference/pull/178), [#179](https://github.com/flisk-sh/flisk-inference/pull/179).
+- `host`: [#130](https://github.com/flisk-sh/host/pull/130), [#131](https://github.com/flisk-sh/host/pull/131), [#132](https://github.com/flisk-sh/host/pull/132), [#134](https://github.com/flisk-sh/host/pull/134), [#135](https://github.com/flisk-sh/host/pull/135).
+- `chat`: [#962](https://github.com/flisk-sh/chat/pull/962), [#963](https://github.com/flisk-sh/chat/pull/963), [#964](https://github.com/flisk-sh/chat/pull/964), [#965](https://github.com/flisk-sh/chat/pull/965), [#966](https://github.com/flisk-sh/chat/pull/966), [#967](https://github.com/flisk-sh/chat/pull/967).
+- `fleet`: [#192](https://github.com/flisk-sh/fleet/pull/192), [#193](https://github.com/flisk-sh/fleet/pull/193), [#194](https://github.com/flisk-sh/fleet/pull/194), [#195](https://github.com/flisk-sh/fleet/pull/195), [#196](https://github.com/flisk-sh/fleet/pull/196), [#197](https://github.com/flisk-sh/fleet/pull/197).
+- `browser`: [#78](https://github.com/flisk-sh/browser/pull/78), [#79](https://github.com/flisk-sh/browser/pull/79), [#80](https://github.com/flisk-sh/browser/pull/80), [#81](https://github.com/flisk-sh/browser/pull/81), [#82](https://github.com/flisk-sh/browser/pull/82).
+- `founder`: [#131](https://github.com/flisk-sh/founder/pull/131), [#132](https://github.com/flisk-sh/founder/pull/132), [#133](https://github.com/flisk-sh/founder/pull/133), [#134](https://github.com/flisk-sh/founder/pull/134).
+
 ## Flisk maintainer reviews (03 Dec 2026)
 
 - [flisk-sh/flisk-cli #261](https://github.com/flisk-sh/flisk-cli/pull/261#pullrequestreview-6171769411) · Changes requested · Windows Python stdout encoding.

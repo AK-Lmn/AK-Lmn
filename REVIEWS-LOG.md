@@ -4,6 +4,12 @@ PRs I have reviewed as a maintainer / reviewer — **200+ reviews** as of 01 Dec
 
 Companion to [PR-LOG.md](PR-LOG.md) — the log of PRs I authored and merged.
 
+## Flisk maintainer reviews (09 Dec 2026)
+
+- `flisk-cli`: [#501](https://github.com/flisk-sh/flisk-cli/pull/501), [#633](https://github.com/flisk-sh/flisk-cli/pull/633), [#661](https://github.com/flisk-sh/flisk-cli/pull/661), [#662](https://github.com/flisk-sh/flisk-cli/pull/662), [#663](https://github.com/flisk-sh/flisk-cli/pull/663), [#664](https://github.com/flisk-sh/flisk-cli/pull/664), [#665](https://github.com/flisk-sh/flisk-cli/pull/665), [#666](https://github.com/flisk-sh/flisk-cli/pull/666), [#667](https://github.com/flisk-sh/flisk-cli/pull/667), [#668](https://github.com/flisk-sh/flisk-cli/pull/668), [#669](https://github.com/flisk-sh/flisk-cli/pull/669), [#609](https://github.com/flisk-sh/flisk-cli/pull/609), [#675](https://github.com/flisk-sh/flisk-cli/pull/675).
+- `founder`: [#124](https://github.com/flisk-sh/founder/pull/124), [#125](https://github.com/flisk-sh/founder/pull/125), [#129](https://github.com/flisk-sh/founder/pull/129), [#130](https://github.com/flisk-sh/founder/pull/130).
+- `flisk-inference`: [#174](https://github.com/flisk-sh/flisk-inference/pull/174) · `host`: [#129](https://github.com/flisk-sh/host/pull/129) · `grow`: [#207](https://github.com/flisk-sh/grow/pull/207).
+
 ## Flisk maintainer reviews (03 Dec 2026)
 
 - [flisk-sh/flisk-cli #261](https://github.com/flisk-sh/flisk-cli/pull/261#pullrequestreview-6171769411) · Changes requested · Windows Python stdout encoding.
