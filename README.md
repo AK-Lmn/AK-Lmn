@@ -9,7 +9,7 @@ Full-stack developer · Flisk maintainer · Building in public
 - **[LibriQ](https://www.libriq.app)** · [Source](https://github.com/AK-Lmn/Libriq) — 3D digital bookshelf and reading tracker. Three.js, offline-first PWA. 65 merged PRs.
 - **[LogicLab](https://loglab.vercel.app)** · [Source](https://github.com/AK-Lmn/Logiclab) — "See your Python code think." Interactive Python execution visualizer, in the browser.
 - **[ChemKit](https://chemkit.vercel.app)** · [Source](https://github.com/AK-Lmn/ChemKit) — Chemistry toolkit with 7 interactive tools.
-- **[Flisk Ecosystem](https://github.com/flisk-sh)** · [Core repo](https://github.com/flisk-sh/flisk) — Maintainer & reviewer across the flisk-sh org. 186 merged PRs across the ecosystem per GitHub search.
+- **[Flisk Ecosystem](https://github.com/flisk-sh)** · [Core repo](https://github.com/flisk-sh/flisk) — Maintainer & reviewer across the flisk-sh org. 384 merged PRs across the ecosystem per GitHub search.
 
 ## Stack
 
